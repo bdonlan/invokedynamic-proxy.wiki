@@ -19,11 +19,11 @@
     ProxyBenchmark.proxy_prims                        avgt  200    2.631 ± 0.017  ns/op
     ProxyBenchmark.proxy_voidMethod                   avgt  200    0.655 ± 0.003  ns/op
 
-|Benchmark name|java.lang.reflect.Proxy|DynamicProxy|
+|Benchmark name|java.lang.reflect.Proxy (ns/op)|DynamicProxy (ns/op)|
 |--------------|-----------------------|------------|
-|No-op handler|0.655 ± 0.003  ns/op|0.262 ± 0.001  ns/op|
-|Single method, object arg|3.009 ± 0.074  ns/op|2.379 ± 0.016  ns/op|
-|Single method, primitive arg|2.631 ± 0.017  ns/op|2.073 ± 0.032  ns/op|
-|Single method, pass-through invocation|11.258 ± 0.049  ns/op|2.030 ± 0.032  ns/op|
-|Multiple methods, primitive arg|8.078 ± 0.619  ns/op|2.263 ± 0.142  ns/op|
-|Construction with state, cached|12.585 ± 0.070  ns/op|7.074 ± 0.031  ns/op|
+|No-op handler|0.655 ± 0.003|0.262 ± 0.001|
+|Single method, object arg|3.009 ± 0.074|2.379 ± 0.016|
+|Single method, primitive arg|2.631 ± 0.017|2.073 ± 0.032|
+|Single method, pass-through invocation|11.258 ± 0.049|2.030 ± 0.032|
+|Multiple methods, primitive arg|8.078 ± 0.619|2.263 ± 0.142|
+|Construction with state, cached|12.585 ± 0.070|7.074 ± 0.031|
